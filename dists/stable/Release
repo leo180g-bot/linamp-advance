@@ -1,0 +1,16 @@
+Origin: linamp-advance
+Label: linamp-advance
+Suite: stable
+Codename: stable
+Architectures: all
+Components: main
+Description: Linamp advance apt repository
+MD5Sum:
+ 0e79ca2cb9875bcfc956c2f761f95fe7 523 main/binary-all/Packages.gz
+ 8b2791cca9ced50be5730ab066b392db 759 main/binary-all/Packages
+SHA1:
+ 2f249f0d5ec595c452bb6fea149a69982217c57a 523 main/binary-all/Packages.gz
+ f573fec0899db3e3467e9ad7d73df9cc0501bcb7 759 main/binary-all/Packages
+SHA256:
+ 61d703c75b1a4031f2088aac83d4e4e826ef8e02aa6935f0a6a4949f6077592b 523 main/binary-all/Packages.gz
+ 1458d52a7966f07f1c84ba1d375ad0ea087d8f4127bcd8c3c443c71111e59d39 759 main/binary-all/Packages
