@@ -5,19 +5,20 @@ Reproductor de audio para Linux con el aspecto y la distribución de Winamp.
 - Python 3 + Tkinter (interfaz) + libVLC (audio) + SQLite (biblioteca)
 - Biblioteca local, ecualizador, listas M3U/M3U8/PLS, radios/URLs, letras, red local (Samba/SFTP)
 - Funciona sin internet (la búsqueda de letras sí usa internet cuando se solicita)
+- Compatible con **32 y 64 bits** (`Architecture: all`, Python puro)
 
 ## Requisitos
 
-- Debian / Ubuntu / Linux Mint (paquete `.deb`)
+- Debian / Ubuntu / Linux Mint
 - Dependencias: `python3`, `python3-tk`, `python3-mutagen`, `python3-vlc`, `vlc`
 - Recomendado para red local: `libglib2.0-bin`, `gvfs-backends`, `gvfs-fuse`
 
 ## Instalación
 
-Descarga el paquete `linamp-advance_7.0.0_all.deb` desde este repositorio y ejecuta:
+Descarga e instala directamente desde GitHub:
 
 ```bash
-cd ~/Descargas   # o la carpeta donde quedó el archivo
+wget https://github.com/leo180g-bot/linamp-advance/releases/download/v7.0.0/linamp-advance_7.0.0_all.deb
 sudo apt install ./linamp-advance_7.0.0_all.deb
 ```
 
@@ -27,7 +28,9 @@ Para reinstalar/actualizar:
 sudo apt install --reinstall ./linamp-advance_7.0.0_all.deb
 ```
 
-> Si descargas el archivo en `/mnt/...` y apt muestra el aviso `N: ... no pôde ser acessado pelo usuário '_apt'`, es solo un aviso: la instalación se realiza igual. Para evitarlo, copia el `.deb` a `/tmp` o a tu carpeta de descargas antes de instalar.
+También puedes descargar el `.deb` desde la página de [Releases](https://github.com/leo180g-bot/linamp-advance/releases/latest).
+
+> Si apt muestra el aviso `N: ... no pôde ser acessado pelo usuário '_apt'` al instalar desde `/mnt/...`, es solo un aviso (la instalación se realiza igual). Para evitarlo, instala desde `/tmp` o desde tu carpeta de descargas.
 
 ## Uso
 
