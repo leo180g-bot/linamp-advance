@@ -13,19 +13,28 @@ Reproductor de audio para Linux con el aspecto y la distribución de Winamp.
 - Dependencias: `python3`, `python3-tk`, `python3-mutagen`, `python3-vlc`, `vlc`
 - Recomendado para red local: `libglib2.0-bin`, `gvfs-backends`, `gvfs-fuse`
 
-## Instalación
+## Instalación (repositorio APT, recomendado)
 
-Descarga e instala directamente desde GitHub:
+Para recibir actualizaciones con `apt`:
+
+```bash
+echo "deb [trusted=yes] https://leo180g-bot.github.io/linamp-advance stable main" | sudo tee /etc/apt/sources.list.d/linamp-advance.list
+sudo apt update
+sudo apt install linamp-advance
+```
+
+Después, para actualizar:
+
+```bash
+sudo apt update
+sudo apt upgrade
+```
+
+## Instalación manual (.deb)
 
 ```bash
 wget https://github.com/leo180g-bot/linamp-advance/releases/download/v7.0.0/linamp-advance_7.0.0_all.deb
 sudo apt install ./linamp-advance_7.0.0_all.deb
-```
-
-Para reinstalar/actualizar:
-
-```bash
-sudo apt install --reinstall ./linamp-advance_7.0.0_all.deb
 ```
 
 También puedes descargar el `.deb` desde la página de [Releases](https://github.com/leo180g-bot/linamp-advance/releases/latest).
