@@ -1,4 +1,4 @@
-# Linamp advance 7.0.38
+# Linamp advance 7.0.39
 
 Reproductor de audio para Linux con el aspecto y la distribución de Winamp.
 
@@ -33,8 +33,8 @@ sudo apt upgrade
 ## Instalación manual (.deb)
 
 ```bash
-wget https://github.com/leo180g-bot/linamp-advance/releases/download/v7.0.38/linamp-advance_7.0.38_all.deb
-sudo apt install ./linamp-advance_7.0.38_all.deb
+wget https://github.com/leo180g-bot/linamp-advance/releases/download/v7.0.39/linamp-advance_7.0.39_all.deb
+sudo apt install ./linamp-advance_7.0.39_all.deb
 ```
 
 También puedes descargar el `.deb` desde la página de [Releases](https://github.com/leo180g-bot/linamp-advance/releases/latest).
