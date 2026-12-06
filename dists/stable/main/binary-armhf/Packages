@@ -971,6 +971,24 @@ Description: Reproductor de audio estilo Winamp para Linux
  Incluye biblioteca, ecualizador, listas, letras, radios y red local.
 
 Package: linamp-advance
+Version: 7.0.58
+Architecture: all
+Maintainer: Linamp advance <noreply@example.com>
+Depends: python3, python3-tk, python3-mutagen, python3-vlc, vlc
+Recommends: libglib2.0-bin, gvfs-backends, gvfs-fuse
+Filename: pool/main/linamp-advance_7.0.58_all.deb
+Size: 392826
+MD5sum: fae17f219dc6e268ad03cb2d7d659d41
+SHA1: b56a0eb901f36678d9b9e01014aaba5e773e419a
+SHA256: 98caa1d8ba0c4159328a973dae5c32ef1c588061c2df02b72db8a4d96ba4bdb8
+Section: sound
+Priority: optional
+Description: Reproductor de audio estilo Winamp para Linux
+ Reproductor de audio para Linux con el aspecto y la distribución de Winamp.
+ Python 3 + Tkinter (interfaz) + libVLC (audio) + SQLite (biblioteca).
+ Incluye biblioteca, ecualizador, listas, letras, radios y red local.
+
+Package: linamp-advance
 Version: 7.0.6
 Architecture: all
 Maintainer: Linamp advance <noreply@example.com>
