@@ -1,4 +1,4 @@
-# Linamp advance 7.0.91
+# Linamp advance 7.0.92
 
 Reproductor de audio para Linux con el aspecto y la distribución de Winamp.
 Python 3 + Tkinter (interfaz) + libVLC (audio) + SQLite (biblioteca).
