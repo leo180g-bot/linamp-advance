@@ -1,19 +1,53 @@
-# Linamp advance 7.0.93
+# Linamp advance 7.1.0
 
 Reproductor de audio para Linux con el aspecto y la distribución de Winamp.
 Python 3 + Tkinter (interfaz) + libVLC (audio) + SQLite (biblioteca).
 Funciona sin internet y en sistemas de 32 o 64 bits: todo sale de los paquetes de la distro.
 
-## Instalar
+## Instalar (Debian / Ubuntu / Mint)
 
-Debian / Ubuntu / Mint (o el `.deb` incluido):
-    sudo apt install python3 python3-tk python3-mutagen python3-vlc vlc
+### Opción recomendada: repositorio APT
+
+Agregar el repositorio (una sola vez):
+
+```bash
+echo "deb [trusted=yes] https://leo180g-bot.github.io/linamp-advance stable main" | sudo tee /etc/apt/sources.list.d/linamp-advance.list
+sudo apt update
+sudo apt install linamp-advance
+```
+
+### Actualizar a una nueva versión
+
+```bash
+sudo apt update
+sudo apt install --only-upgrade linamp-advance
+```
+
+Para comprobar qué versión quedaría instalada:
+
+```bash
+apt policy linamp-advance
+```
+
+### Opción manual: paquete `.deb`
+
+También puedes descargar el `.deb` de la versión deseada desde este repositorio (o desde Releases) e instalarlo:
+
+```bash
+sudo apt install ./linamp-advance_7.1.0_all.deb
+```
+
+### Dependencias (otras distros / ejecución desde código)
 
 Fedora:
-    sudo dnf install python3 python3-tkinter python3-mutagen python3-vlc vlc
+```bash
+sudo dnf install python3 python3-tkinter python3-mutagen python3-vlc vlc
+```
 
 Arch / Manjaro:
-    sudo pacman -S python tk python-mutagen python-vlc vlc
+```bash
+sudo pacman -S python tk python-mutagen python-vlc vlc
+```
 
 Para la red local (Samba) hacen falta además `libglib2.0-bin`, `gvfs-backends` y `gvfs-fuse`
 (el `.deb` los recomienda). Con pip: `pip install -r requirements.txt` (igualmente hacen falta Tk y VLC).
