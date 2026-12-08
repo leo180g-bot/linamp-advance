@@ -1,4 +1,4 @@
-# Linamp advance 7.1.2
+# Linamp advance 7.1.3
 
 Reproductor de audio para Linux con el aspecto y la distribución de Winamp.
 Python 3 + Tkinter (interfaz) + libVLC (audio) + SQLite (biblioteca).
@@ -34,7 +34,7 @@ apt policy linamp-advance
 También puedes descargar el `.deb` de la versión deseada desde este repositorio (o desde Releases) e instalarlo:
 
 ```bash
-sudo apt install ./linamp-advance_7.1.2_all.deb
+sudo apt install ./linamp-advance_7.1.3_all.deb
 ```
 
 ### Dependencias (otras distros / ejecución desde código)
