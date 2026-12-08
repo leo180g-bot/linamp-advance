@@ -77,10 +77,10 @@ Maintainer: Linamp advance <noreply@example.com>
 Depends: python3, python3-tk, python3-mutagen, python3-vlc, vlc
 Recommends: libglib2.0-bin, gvfs-backends, gvfs-fuse
 Filename: pool/main/linamp-advance_7.1.2_all.deb
-Size: 412458
-MD5sum: 0d367e5328e4b06d2cb6e5c1018aa7f1
-SHA1: aff25e459b0aba1bd228faadfabe97833780df14
-SHA256: 5379c63b262eea98f3f25cf3af7451c3c036f5d47ccc095c9b01dc8625b39fa0
+Size: 412506
+MD5sum: ccf4264f902ea24eebd14ef38cf524aa
+SHA1: b45f92f1cab38be66c2ebb7912d3b489851f7a5f
+SHA256: 494f648d6ee72a6da06f133e519e226e42b3a525f1c71394374cd0fd5f179877
 Section: sound
 Priority: optional
 Description: Reproductor de audio estilo Winamp para Linux
