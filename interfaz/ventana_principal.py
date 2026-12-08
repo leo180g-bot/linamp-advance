@@ -20,7 +20,7 @@ from nucleo import registro_errores
 
 log = registro_errores.obtener("ventana")
 
-VERSION_ACTUAL = "7.1.8"
+VERSION_ACTUAL = "7.1.9"
 
 NOMBRES_PANELES = (("reproductor", "Reproductor"), ("ecualizador", "Ecualizador"),
                    ("lista", "Lista de reproducción"), ("generador", "Generador de listas"),
@@ -225,7 +225,9 @@ class VentanaPrincipal:
 
         barra.add_command(label="Ajustes", command=self.ajustes.mostrar)
         ayuda = tk.Menu(barra, tearoff=False)
+        ayuda.add_command(label="Guía / README…", command=self._mostrar_readme)
         ayuda.add_command(label="Buscar actualizaciones…", command=self._buscar_actualizaciones)
+        ayuda.add_separator()
         ayuda.add_command(label="Acerca de Linamp advance", command=self._acerca_de)
         barra.add_cascade(label="Ayuda", menu=ayuda)
         raiz.configure(menu=barra)
@@ -965,6 +967,44 @@ class VentanaPrincipal:
             "Incluye biblioteca, ecualizador, listas, letras, radios y podcasts." % VERSION_ACTUAL,
             parent=self.ctx.raiz,
         )
+
+    def _mostrar_readme(self):
+        from pathlib import Path
+        raiz = self.ctx.raiz
+        ruta = Path(__file__).resolve().parents[1] / "README.md"
+        texto = ""
+        try:
+            texto = ruta.read_text(encoding="utf-8", errors="replace")
+        except Exception as e:
+            messagebox.showwarning("Guía / README", f"No se pudo leer README.md:\n\n{e}", parent=raiz)
+            return
+
+        dlg = tk.Toplevel(raiz)
+        dlg.title("Linamp advance - Guía / README")
+        dlg.geometry("900x700")
+        dlg.minsize(600, 400)
+        dlg.transient(raiz)
+        dlg.columnconfigure(0, weight=1)
+        dlg.rowconfigure(0, weight=1)
+
+        marco = ttk.Frame(dlg, padding=8)
+        marco.grid(row=0, column=0, sticky="nsew")
+        marco.columnconfigure(0, weight=1)
+        marco.rowconfigure(0, weight=1)
+
+        txt = tk.Text(marco, wrap="word", padx=10, pady=10)
+        txt.grid(row=0, column=0, sticky="nsew")
+        sb = ttk.Scrollbar(marco, orient="vertical", command=txt.yview)
+        txt.configure(yscrollcommand=sb.set)
+        sb.grid(row=0, column=1, sticky="ns")
+
+        txt.insert("1.0", texto)
+        txt.configure(state="disabled")
+
+        pie = ttk.Frame(marco)
+        pie.grid(row=1, column=0, columnspan=2, sticky="ew", pady=(8, 0))
+        ttk.Label(pie, text=str(ruta)).pack(side="left")
+        ttk.Button(pie, text="Cerrar", command=dlg.destroy).pack(side="right")
 
     def _actualizar_titulo_compacto(self, pista=None):
         if not self._modo_compacto:

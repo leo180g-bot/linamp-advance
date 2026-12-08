@@ -25,7 +25,7 @@ from servicios.motor_audio import MotorAudio, MotorAudioError
 def main():
     registro_errores.iniciar()
     log = registro_errores.obtener("main")
-    log.info("Iniciando Linamp advance 7.1.8")
+    log.info("Iniciando Linamp advance 7.1.9")
 
     config = Configuracion()
     config.cargar()
