@@ -33,10 +33,19 @@ sudo apt install --only-upgrade linamp-advance
 
 ### Opción manual (paquete .deb)
 
-Descarga el `.deb` desde Releases y ejecuta:
+Descarga el `.deb` desde [Releases](https://github.com/leo180g-bot/linamp-advance/releases) (o desde los archivos del repo) y ejecuta:
 
 ```bash
 sudo apt install ./linamp-advance_7.1.8_all.deb
+```
+
+### Opción manual (código fuente)
+
+```bash
+sudo apt install python3 python3-tk python3-mutagen python3-vlc vlc
+git clone https://github.com/leo180g-bot/linamp-advance.git
+cd linamp-advance
+python3 main.py
 ```
 
 ### Dependencias (paquetes de la distro)
