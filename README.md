@@ -1,8 +1,15 @@
-# Linamp advance 7.1.14
+# Linamp advance 7.1.15
 
 Reproductor de audio para Linux con el aspecto y la distribución de Winamp.
 Python 3 + Tkinter (interfaz) + libVLC (audio) + SQLite (biblioteca).
 Funciona sin internet y en sistemas de 32 o 64 bits: todo sale de los paquetes de la distro.
+
+## Novedades (7.1.15)
+
+- Editor de etiquetas: búsqueda online de metadatos mejorada (combina MusicBrainz + iTunes y ordena por coincidencia).
+- Editor de etiquetas: descarga de carátulas con más candidatos (Cover Art Archive, iTunes, TheAudioDB) y selector con vista previa.
+- Editor de etiquetas: al editar varias canciones se puede elegir la pista desde el selector para cargar/editar sus datos.
+- Etiquetas: mejor detección de artista/título/número desde el nombre del archivo cuando faltan metadatos.
 
 ## Novedades (7.1.14)
 
@@ -76,7 +83,7 @@ sudo apt install --only-upgrade linamp-advance
 Descarga el `.deb` desde [Releases](https://github.com/leo180g-bot/linamp-advance/releases) (o desde los archivos del repo) y ejecuta:
 
 ```bash
-sudo apt install ./linamp-advance_7.1.14_all.deb
+sudo apt install ./linamp-advance_7.1.15_all.deb
 ```
 
 ### Opción manual (código fuente)
