@@ -1,8 +1,22 @@
-# Linamp advance 7.1.17
+# Linamp advance 7.1.18
 
 Reproductor de audio para Linux con el aspecto y la distribución de Winamp.
 Python 3 + Tkinter (interfaz) + libVLC (audio) + SQLite (biblioteca).
 Funciona sin internet y en sistemas de 32 o 64 bits: todo sale de los paquetes de la distro.
+
+## Novedades (7.1.18)
+
+- Estabilidad: los bucles de sondeo de biblioteca, Abrir, red local y Ventana de información ya no se detienen ante un error inesperado.
+- Estabilidad: se cancelan los bucles de visualización y del crossfade al cambiar de pista (evita consumo de CPU y volumen errático).
+- Estabilidad: los hilos de metadatos/caratulas y exploración comprueban que la ventana siga abierta antes de actualizar la interfaz.
+- Biblioteca: un escaneo sin archivos (montaje SMB caído o sin permisos) ya no borra la biblioteca completa.
+- Corrección: «Reproducir a continuación» funcionaba solo si ya sonaba una pista.
+- Corrección: el prefetch de letras se reactiva correctamente después de detenerlo.
+- Seguridad: control web solo localhost rechaza peticiones con Origin externo (CSRF); el XML remoto con DTD/entidades se rechaza.
+- Red: se cierran los descriptores del pseudoterminal si falla el montaje SMB.
+- Metadatos: MusicBrainz respeta el límite de una petición por segundo.
+- Descargas: se eliminan los archivos parciales de podcast y se limita el tamaño por episodio.
+- Pruebas: las 10 suites (incluida una nueva de regresiones) pasan; se actualizaron las pruebas obsoletas de interfaz y menús.
 
 ## Novedades (7.1.17)
 
@@ -92,7 +106,7 @@ sudo apt install --only-upgrade linamp-advance
 Descarga el `.deb` desde [Releases](https://github.com/leo180g-bot/linamp-advance/releases) (o desde los archivos del repo) y ejecuta:
 
 ```bash
-sudo apt install ./linamp-advance_7.1.17_all.deb
+sudo apt install ./linamp-advance_7.1.18_all.deb
 ```
 
 ### Opción manual (código fuente)
