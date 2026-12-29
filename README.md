@@ -1,8 +1,12 @@
-# Linamp advance 7.1.39
+# Linamp advance 7.1.40
 
 Reproductor de audio para Linux con el aspecto y la distribución de Winamp.
 Python 3 + Tkinter (interfaz) + libVLC (audio) + SQLite (biblioteca).
 Funciona sin internet y en sistemas de 32 o 64 bits: todo sale de los paquetes de la distro.
+
+## Novedades (7.1.40)
+
+- Se eliminó Now Playing (carátula grande y letras) y su acceso de menú; se mantiene Letras OSD.
 
 ## Novedades (7.1.39)
 
@@ -193,7 +197,7 @@ sudo apt install --only-upgrade linamp-advance
 Descarga el `.deb` desde [Releases](https://github.com/leo180g-bot/linamp-advance/releases) (o desde los archivos del repo) y ejecuta:
 
 ```bash
-sudo apt install ./linamp-advance_7.1.39_all.deb
+sudo apt install ./linamp-advance_7.1.40_all.deb
 ```
 
 ### Opción manual (código fuente)
