@@ -1,8 +1,13 @@
-# Linamp advance 7.1.20
+# Linamp advance 7.1.21
 
 Reproductor de audio para Linux con el aspecto y la distribución de Winamp.
 Python 3 + Tkinter (interfaz) + libVLC (audio) + SQLite (biblioteca).
 Funciona sin internet y en sistemas de 32 o 64 bits: todo sale de los paquetes de la distro.
+
+## Novedades (7.1.21)
+
+- Radios y Podcasts en ventanas independientes (menú Archivo > Radios online… / Podcasts…), separados de la Biblioteca.
+- Ajuste de estructura inspirado en Linamp-Advance Beta (Godot): acceso directo a radios/podcasts desde menú.
 
 ## Novedades (7.1.20)
 
@@ -116,7 +121,7 @@ sudo apt install --only-upgrade linamp-advance
 Descarga el `.deb` desde [Releases](https://github.com/leo180g-bot/linamp-advance/releases) (o desde los archivos del repo) y ejecuta:
 
 ```bash
-sudo apt install ./linamp-advance_7.1.20_all.deb
+sudo apt install ./linamp-advance_7.1.21_all.deb
 ```
 
 ### Opción manual (código fuente)
